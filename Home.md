@@ -1,5 +1,4 @@
-# Tactile Maps Wiki
-
+# Tactile Maps
 Tactile Maps is a QGIS plugin with plugin with useful processing tools for
 creating maps for the blind.
 
@@ -9,6 +8,12 @@ Currently, it includes 5 algorithms:
 - Extract edges.
 - Write Braille.
 - Rasterize.
+
+It was created for the *Laboratorio de Geociencias* of the *Facultad de
+Ingeniería del Ejército, Universidad de la Defensa*, Argentina, under the
+*Proyecto de Desarrollo Tecnológico Y Social (PDTS–FIE): Mapas táctiles
+geográficos (3D) con fines educativos para personas con discapacidad visual*
+project.
 
 ## Compute scale
 Compute the scale denominator for a map, from an extent.
